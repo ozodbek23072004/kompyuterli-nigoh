@@ -111,8 +111,7 @@ def build():
 
     S = []
     S.append(P("Mustaqil taʼlim hisoboti", s_title))
-    S.append(P("Mavzu: Affin almashtirishlar (2.6–23 tenglama asosida)<br/>"
-               "Fan: Kompyuter grafikasi", s_sub))
+    S.append(P("Fan: Kompyuterli nigoh", s_sub))
 
     # 1
     S.append(P("1. Vazifa", s_h1))

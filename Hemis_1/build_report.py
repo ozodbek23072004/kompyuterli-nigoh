@@ -95,8 +95,7 @@ def build():
     t.alignment = WD_ALIGN_PARAGRAPH.CENTER
     sub = doc.add_paragraph()
     sub.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    r = sub.add_run("Mavzu: Affin almashtirishlar (2.6–23 tenglama asosida)\n"
-                    "Fan: Kompyuter grafikasi")
+    r = sub.add_run("Fan: Kompyuterli nigoh")
     r.bold = True
     r.font.size = Pt(13)
 
